@@ -1,10 +1,4 @@
 {
- "a_perfect_circle": {
-  "artist": "A Perfect Circle",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Judith"
- },
  "akriila": {
   "artist": "Akriila",
   "kb": 468,
@@ -100,6 +94,12 @@
   "kb": 468,
   "origen": "lastfm",
   "track": "Hasta el Amanecer"
+ },
+ "rush": {
+  "artist": "RUSH",
+  "kb": 468,
+  "origen": "lastfm",
+  "track": "Tom Sawyer"
  },
  "slayer": {
   "artist": "Slayer",
