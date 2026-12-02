@@ -71,6 +71,12 @@
   "origen": "lastfm",
   "track": "ANDO"
  },
+ "karol_g": {
+  "artist": "Karol G",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "Si Antes Te Hubiera Conocido"
+ },
  "kidd_voodoo": {
   "artist": "Kidd Voodoo",
   "kb": 468,
@@ -82,12 +88,6 @@
   "kb": 468,
   "origen": "lastfm",
   "track": "Oye Mi Amor"
- },
- "maria_becerra": {
-  "artist": "Maria Becerra",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "AUTOMÁTICO"
  },
  "nicky_jam": {
   "artist": "Nicky Jam",
@@ -101,16 +101,16 @@
   "origen": "lastfm",
   "track": "Tom Sawyer"
  },
+ "saint_levant": {
+  "artist": "Saint Levant",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "MASLA7JIYA / مصلحجية"
+ },
  "slayer": {
   "artist": "Slayer",
   "kb": 468,
   "origen": "lastfm",
   "track": "Raining Blood"
- },
- "this_is_lorelei": {
-  "artist": "This is Lorelei",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Where's Your Love Now"
  }
 }
