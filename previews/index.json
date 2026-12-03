@@ -71,6 +71,12 @@
   "origen": "lastfm",
   "track": "ANDO"
  },
+ "karol_g": {
+  "artist": "Karol G",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "Si Antes Te Hubiera Conocido"
+ },
  "kidd_voodoo": {
   "artist": "Kidd Voodoo",
   "kb": 468,
@@ -82,12 +88,6 @@
   "kb": 468,
   "origen": "lastfm",
   "track": "Oye Mi Amor"
- },
- "nicky_jam": {
-  "artist": "Nicky Jam",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Hasta el Amanecer"
  },
  "rush": {
   "artist": "RUSH",
