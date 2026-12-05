@@ -29,18 +29,6 @@
   "origen": "lastfm",
   "track": "Smoke On the Water"
  },
- "giant_rooks": {
-  "artist": "Giant Rooks",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Wild Stare"
- },
- "gorillaz": {
-  "artist": "GORILLAZ",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Feel Good Inc"
- },
  "guy_gerber": {
   "artist": "Guy Gerber",
   "kb": 468,
@@ -83,6 +71,12 @@
   "origen": "lastfm",
   "track": "Oye Mi Amor"
  },
+ "pitbull": {
+  "artist": "Pitbull",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "El Taxi (feat. Sensato & Osmani Garcia)"
+ },
  "rush": {
   "artist": "RUSH",
   "kb": 468,
@@ -94,6 +88,12 @@
   "kb": 468,
   "origen": "itunes",
   "track": "MASLA7JIYA / مصلحجية"
+ },
+ "slaughter_to_prevail": {
+  "artist": "Slaughter to Prevail",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "Banditos"
  },
  "slayer": {
   "artist": "Slayer",
