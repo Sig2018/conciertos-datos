@@ -1,16 +1,4 @@
 {
- "akriila": {
-  "artist": "Akriila",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "superficial"
- },
- "anuel_aa": {
-  "artist": "Anuel AA",
-  "kb": 468,
-  "origen": "itunes",
-  "track": "Little Demon"
- },
  "anyma": {
   "artist": "Anyma",
   "kb": 468,
@@ -47,41 +35,11 @@
   "origen": "lastfm",
   "track": "Al Siguiente Nivel"
  },
- "jere_klein": {
-  "artist": "Jere Klein",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "ANDO"
- },
- "karol_g": {
-  "artist": "Karol G",
-  "kb": 468,
-  "origen": "itunes",
-  "track": "Si Antes Te Hubiera Conocido"
- },
  "kidd_voodoo": {
   "artist": "Kidd Voodoo",
   "kb": 468,
   "origen": "itunes",
   "track": "Destello..."
- },
- "mana": {
-  "artist": "Maná",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Oye Mi Amor"
- },
- "pitbull": {
-  "artist": "Pitbull",
-  "kb": 468,
-  "origen": "itunes",
-  "track": "El Taxi (feat. Sensato & Osmani Garcia)"
- },
- "rush": {
-  "artist": "RUSH",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Tom Sawyer"
  },
  "saint_levant": {
   "artist": "Saint Levant",
@@ -94,11 +52,5 @@
   "kb": 468,
   "origen": "itunes",
   "track": "Banditos"
- },
- "slayer": {
-  "artist": "Slayer",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Raining Blood"
  }
 }
