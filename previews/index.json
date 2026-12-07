@@ -1,4 +1,16 @@
 {
+ "akriila": {
+  "artist": "Akriila",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "santiago de chile (feat. Guitarricadelafuente)"
+ },
+ "anuel_aa": {
+  "artist": "Anuel AA",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "Little Demon"
+ },
  "anyma": {
   "artist": "Anyma",
   "kb": 468,
@@ -11,11 +23,11 @@
   "origen": "lastfm",
   "track": "Chan Chan"
  },
- "candelabro": {
-  "artist": "Candelabro",
+ "chico_trujillo": {
+  "artist": "Chico Trujillo",
   "kb": 468,
-  "origen": "itunes",
-  "track": "Fracaso"
+  "origen": "deezer",
+  "track": "Loca"
  },
  "deep_purple": {
   "artist": "Deep Purple",
@@ -41,11 +53,53 @@
   "origen": "lastfm",
   "track": "Al Siguiente Nivel"
  },
+ "jere_klein": {
+  "artist": "Jere Klein",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "ANDO"
+ },
+ "karol_g": {
+  "artist": "Karol G",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Si Antes Te Hubiera Conocido"
+ },
  "kidd_voodoo": {
   "artist": "Kidd Voodoo",
   "kb": 468,
   "origen": "itunes",
   "track": "Destello..."
+ },
+ "los_vasquez": {
+  "artist": "Los Vasquez",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Miénteme una Vez"
+ },
+ "macha_y_el_bloque_depresivo": {
+  "artist": "Macha y El Bloque Depresivo",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Continentales"
+ },
+ "myriam_hernandez": {
+  "artist": "Myriam Hernandez",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "El Hombre Que Yo Amo"
+ },
+ "pitbull": {
+  "artist": "Pitbull",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "International Love (feat. Chris Brown)"
+ },
+ "rush": {
+  "artist": "RUSH",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Tom Sawyer"
  },
  "saint_levant": {
   "artist": "Saint Levant",
@@ -58,5 +112,11 @@
   "kb": 468,
   "origen": "itunes",
   "track": "Banditos"
+ },
+ "slayer": {
+  "artist": "Slayer",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Raining Blood"
  }
 }
