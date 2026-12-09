@@ -29,12 +29,6 @@
   "origen": "deezer",
   "track": "Loca"
  },
- "deep_purple": {
-  "artist": "Deep Purple",
-  "kb": 467,
-  "origen": "lastfm",
-  "track": "Smoke On the Water"
- },
  "guy_gerber": {
   "artist": "Guy Gerber",
   "kb": 468,
@@ -64,6 +58,18 @@
   "kb": 468,
   "origen": "deezer",
   "track": "Si Antes Te Hubiera Conocido"
+ },
+ "lali": {
+  "artist": "Lali",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "FANÁTICO"
+ },
+ "laura_pausini": {
+  "artist": "Laura Pausini",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Entre tú y mil mares"
  },
  "los_vasquez": {
   "artist": "Los Vasquez",
@@ -100,12 +106,6 @@
   "kb": 468,
   "origen": "itunes",
   "track": "MASLA7JIYA / مصلحجية"
- },
- "slaughter_to_prevail": {
-  "artist": "Slaughter to Prevail",
-  "kb": 468,
-  "origen": "itunes",
-  "track": "Banditos"
  },
  "slayer": {
   "artist": "Slayer",
