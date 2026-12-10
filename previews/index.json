@@ -47,12 +47,6 @@
   "origen": "lastfm",
   "track": "Alturas"
  },
- "javiera_mena": {
-  "artist": "Javiera Mena",
-  "kb": 468,
-  "origen": "lastfm",
-  "track": "Al Siguiente Nivel"
- },
  "jere_klein": {
   "artist": "Jere Klein",
   "kb": 468,
@@ -70,6 +64,12 @@
   "kb": 468,
   "origen": "deezer",
   "track": "Dime Qué Pasa"
+ },
+ "lali": {
+  "artist": "Lali",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "FANÁTICO"
  },
  "los_vasquez": {
   "artist": "Los Vasquez",
