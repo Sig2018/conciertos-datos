@@ -29,6 +29,12 @@
   "origen": "deezer",
   "track": "Loca"
  },
+ "de_la_rose": {
+  "artist": "De La Rose",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "La Vida Es Una"
+ },
  "guy_gerber": {
   "artist": "Guy Gerber",
   "kb": 468,
@@ -59,17 +65,11 @@
   "origen": "deezer",
   "track": "Si Antes Te Hubiera Conocido"
  },
- "lali": {
-  "artist": "Lali",
-  "kb": 468,
-  "origen": "itunes",
-  "track": "FANÁTICO"
- },
- "laura_pausini": {
-  "artist": "Laura Pausini",
+ "la_floripondio": {
+  "artist": "La Floripondio",
   "kb": 468,
   "origen": "deezer",
-  "track": "Entre tú y mil mares"
+  "track": "Dime Qué Pasa"
  },
  "los_vasquez": {
   "artist": "Los Vasquez",
