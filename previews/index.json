@@ -71,6 +71,12 @@
   "origen": "itunes",
   "track": "FANÁTICO"
  },
+ "laura_pausini": {
+  "artist": "Laura Pausini",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Se Fue"
+ },
  "los_vasquez": {
   "artist": "Los Vasquez",
   "kb": 468,
@@ -106,11 +112,5 @@
   "kb": 468,
   "origen": "itunes",
   "track": "MASLA7JIYA / مصلحجية"
- },
- "slayer": {
-  "artist": "Slayer",
-  "kb": 468,
-  "origen": "deezer",
-  "track": "Raining Blood"
  }
 }
