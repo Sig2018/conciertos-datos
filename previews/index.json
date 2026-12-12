@@ -35,6 +35,12 @@
   "origen": "itunes",
   "track": "La Vida Es Una"
  },
+ "foo_fighters": {
+  "artist": "Foo Fighters",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Big Me"
+ },
  "guy_gerber": {
   "artist": "Guy Gerber",
   "kb": 468,
@@ -46,12 +52,6 @@
   "kb": 468,
   "origen": "lastfm",
   "track": "Alturas"
- },
- "jere_klein": {
-  "artist": "Jere Klein",
-  "kb": 468,
-  "origen": "itunes",
-  "track": "ANDO"
  },
  "karol_g": {
   "artist": "Karol G",
