@@ -1,10 +1,4 @@
 {
- "akriila": {
-  "artist": "Akriila",
-  "kb": 468,
-  "origen": "deezer",
-  "track": "santiago de chile (feat. Guitarricadelafuente)"
- },
  "anuel_aa": {
   "artist": "Anuel AA",
   "kb": 468,
@@ -40,6 +34,12 @@
   "kb": 468,
   "origen": "deezer",
   "track": "Big Me"
+ },
+ "fuerza_regida": {
+  "artist": "Fuerza Regida",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "Piensa en Mí"
  },
  "guy_gerber": {
   "artist": "Guy Gerber",
@@ -77,17 +77,11 @@
   "origen": "deezer",
   "track": "Se Fue"
  },
- "los_vasquez": {
-  "artist": "Los Vasquez",
+ "lp": {
+  "artist": "LP",
   "kb": 468,
   "origen": "deezer",
-  "track": "Miénteme una Vez"
- },
- "macha_y_el_bloque_depresivo": {
-  "artist": "Macha y El Bloque Depresivo",
-  "kb": 468,
-  "origen": "deezer",
-  "track": "Continentales"
+  "track": "Lost on You"
  },
  "myriam_hernandez": {
   "artist": "Myriam Hernandez",
@@ -112,5 +106,11 @@
   "kb": 468,
   "origen": "itunes",
   "track": "MASLA7JIYA / مصلحجية"
+ },
+ "sin_bandera": {
+  "artist": "Sin Bandera",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Que Lloro"
  }
 }
