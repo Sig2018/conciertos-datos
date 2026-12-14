@@ -17,17 +17,17 @@
   "origen": "lastfm",
   "track": "Chan Chan"
  },
+ "charlie_zaa": {
+  "artist": "Charlie Zaa",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Sentimientos: Un Disco Más / Niégalo Todo"
+ },
  "chico_trujillo": {
   "artist": "Chico Trujillo",
   "kb": 468,
   "origen": "deezer",
   "track": "Loca"
- },
- "de_la_rose": {
-  "artist": "De La Rose",
-  "kb": 468,
-  "origen": "itunes",
-  "track": "La Vida Es Una"
  },
  "foo_fighters": {
   "artist": "Foo Fighters",
