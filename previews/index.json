@@ -17,12 +17,6 @@
   "origen": "lastfm",
   "track": "Chan Chan"
  },
- "charlie_zaa": {
-  "artist": "Charlie Zaa",
-  "kb": 468,
-  "origen": "deezer",
-  "track": "Sentimientos: Un Disco Más / Niégalo Todo"
- },
  "chico_trujillo": {
   "artist": "Chico Trujillo",
   "kb": 468,
@@ -52,6 +46,12 @@
   "kb": 468,
   "origen": "lastfm",
   "track": "Alturas"
+ },
+ "jairo_vera": {
+  "artist": "Jairo Vera",
+  "kb": 468,
+  "origen": "itunes",
+  "track": "Mirador"
  },
  "karol_g": {
   "artist": "Karol G",
