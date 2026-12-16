@@ -77,6 +77,12 @@
   "origen": "deezer",
   "track": "Se Fue"
  },
+ "lion_s_law": {
+  "artist": "LION´S LAW",
+  "kb": 467,
+  "origen": "deezer",
+  "track": "Destin Criminel"
+ },
  "lp": {
   "artist": "LP",
   "kb": 468,
@@ -106,11 +112,5 @@
   "kb": 468,
   "origen": "itunes",
   "track": "MASLA7JIYA / مصلحجية"
- },
- "sin_bandera": {
-  "artist": "Sin Bandera",
-  "kb": 468,
-  "origen": "deezer",
-  "track": "Que Lloro"
  }
 }
