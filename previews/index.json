@@ -1,9 +1,9 @@
 {
- "anuel_aa": {
-  "artist": "Anuel AA",
+ "alejandro_sanz": {
+  "artist": "Alejandro Sanz",
   "kb": 468,
-  "origen": "itunes",
-  "track": "Little Demon"
+  "origen": "deezer",
+  "track": "Y, ¿Si Fuera Ella?"
  },
  "anyma": {
   "artist": "Anyma",
@@ -112,5 +112,11 @@
   "kb": 468,
   "origen": "itunes",
   "track": "MASLA7JIYA / مصلحجية"
+ },
+ "sin_bandera": {
+  "artist": "Sin Bandera",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Que Lloro"
  }
 }
