@@ -17,6 +17,12 @@
   "origen": "lastfm",
   "track": "Chan Chan"
  },
+ "charlie_zaa": {
+  "artist": "Charlie Zaa",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "Sentimientos: Un Disco Más / Niégalo Todo"
+ },
  "chico_trujillo": {
   "artist": "Chico Trujillo",
   "kb": 468,
@@ -88,12 +94,6 @@
   "kb": 468,
   "origen": "deezer",
   "track": "Lost on You"
- },
- "myriam_hernandez": {
-  "artist": "Myriam Hernandez",
-  "kb": 468,
-  "origen": "deezer",
-  "track": "El Hombre Que Yo Amo"
  },
  "pitbull": {
   "artist": "Pitbull",
