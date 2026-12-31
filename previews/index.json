@@ -1,10 +1,4 @@
 {
- "alejandro_sanz": {
-  "artist": "Alejandro Sanz",
-  "kb": 468,
-  "origen": "deezer",
-  "track": "Y, ¿Si Fuera Ella?"
- },
  "anyma": {
   "artist": "Anyma",
   "kb": 468,
@@ -52,6 +46,12 @@
   "kb": 468,
   "origen": "deezer",
   "track": "Si Antes Te Hubiera Conocido"
+ },
+ "ki_ki": {
+  "artist": "KI/KI",
+  "kb": 468,
+  "origen": "deezer",
+  "track": "What's a Girl to Do in '25"
  },
  "la_floripondio": {
   "artist": "La Floripondio",
